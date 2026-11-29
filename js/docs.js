@@ -76,9 +76,17 @@ function initCQSlider() {
 
   if (!slider || !stage) return;
 
+  // Width available inside the demo box (the stage is capped to this in CSS)
+  function available() {
+    const box = stage.parentElement;
+    const cs = getComputedStyle(box);
+    return Math.floor(box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight));
+  }
+
   function update(val) {
-    const w = parseInt(val, 10);
-    stage.style.width = w + 'px';
+    stage.style.width = parseInt(val, 10) + 'px';
+    // Label the width the stage actually ends up at
+    const w = Math.min(parseInt(val, 10), available());
     if (widthLabel) widthLabel.textContent = w + 'px';
     if (stateLabel) {
       if (w >= 560)      stateLabel.textContent = '\u2265560px \u2014 wide (3 columns)';
@@ -87,8 +95,22 @@ function initCQSlider() {
     }
   }
 
-  slider.addEventListener('input', () => update(slider.value));
-  update(slider.value);
+  // Cap the slider at the space available so the demo never overflows the
+  // page on narrow screens, and restore the reader's chosen width when
+  // there is room again.
+  const MAX = parseInt(slider.max, 10);
+  let wanted = parseInt(slider.value, 10);
+  function fit() {
+    const max = Math.max(parseInt(slider.min, 10), Math.min(MAX, available()));
+    slider.max = max;
+    slider.value = Math.min(wanted, max);
+    update(slider.value);
+  }
+
+  slider.addEventListener('input', () => { wanted = parseInt(slider.value, 10); update(slider.value); });
+  // Re-fit whenever the demo box changes size (first layout, font load, resize)
+  new ResizeObserver(fit).observe(stage.parentElement);
+  fit();
 }
 
 
