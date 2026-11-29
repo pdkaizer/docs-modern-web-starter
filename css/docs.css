@@ -12,7 +12,9 @@
   /* Shell */
   .docs-shell {
     display: grid;
-    grid-template-columns: 260px 1fr;
+    /* minmax(0, …) keeps the main column within the viewport instead of
+       growing to fit its widest content */
+    grid-template-columns: 260px minmax(0, 1fr);
     grid-template-rows: auto 1fr;
     grid-template-areas:
       "sidebar topbar"
@@ -732,7 +734,7 @@
   /* Responsive — collapse sidebar */
   @media (max-width: 900px) {
     .docs-shell {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       grid-template-areas:
         "topbar"
         "content";
@@ -744,6 +746,9 @@
 
     .docs-two-col {
       flex-direction: column;
+      /* stretch, not start: in a column the article must fill the
+         viewport width, so wide code blocks scroll inside their own box */
+      align-items: stretch;
       padding: var(--space-8) var(--space-5);
     }
 
