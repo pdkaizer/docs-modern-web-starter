@@ -67,3 +67,7 @@ All features have broad modern browser support:
 | Container Queries | 105 | 110 | 16 |
 | `color-mix()` | 111 | 113 | 16.2 |
 | `clamp()` | 79 | 75 | 13.1 |
+
+## License
+
+[O'Saasy License](https://osaasy.dev), the same as the [Modern Web Starter](https://github.com/pdkaizer/modern-web-starter). See [LICENSE.md](LICENSE.md). Use it freely, including commercially; the one restriction is offering it as a competing hosted (SaaS) product.
