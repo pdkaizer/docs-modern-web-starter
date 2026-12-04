@@ -33,13 +33,8 @@
     /* High-specificity rule — ID + class, lives here in an unlabelled block
        to demonstrate the point: even without @layer this selector is strong */
     #layer-demo-card.demo-card {
-      background: #dbeafe;
-      border-color: #3b82f6;
-    }
-
-    [data-theme="dark"] #layer-demo-card.demo-card {
-      background: rgb(59 130 246 / 0.15);
-      border-color: #60a5fa;
+      background: var(--info-bg);
+      border-color: var(--info-border);
     }
 
     /* Applied by the demo button — in @layer utilities it would win,
@@ -63,21 +58,15 @@
 
     .layer-demo-tag.is-components {
       opacity: 1;
-      border-color: #3b82f6;
-      color: #1d4ed8;
-      background: #dbeafe;
-    }
-
-    [data-theme="dark"] .layer-demo-tag.is-components {
-      color: #93c5fd;
-      background: rgb(59 130 246 / 0.1);
-      border-color: rgb(59 130 246 / 0.4);
+      border-color: var(--info-border);
+      color: var(--info-fg);
+      background: var(--info-bg);
     }
 
     .layer-demo-tag.is-utilities {
       opacity: 1;
       border-color: var(--accent-default);
-      color: var(--accent-text, var(--accent-default));
+      color: var(--accent-fg);
       background: var(--accent-subtle);
     }
 
@@ -125,7 +114,7 @@
     .demo-action-btn:hover { border-color: var(--accent-default); color: var(--text-primary); }
     .demo-action-btn.is-active {
       border-color: var(--accent-default);
-      color: var(--accent-text, var(--accent-default));
+      color: var(--accent-fg);
       background: var(--accent-subtle);
     }
   </style>

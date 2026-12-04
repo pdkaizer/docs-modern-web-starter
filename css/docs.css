@@ -5,6 +5,106 @@
   The layer declaration in main.css already covers the order.
 */
 
+/* ── Docs tokens ─────────────────────────────────────────────────────────── */
+/* Colours only the docs need (code syntax, compare panels, info demo). Same three tiers
+   and light/dark pattern as css/tokens.css, which stays identical to the
+   starter's. Every syntax colour meets 4.5:1 on the code block background. */
+
+@layer tokens {
+
+  :root {
+    --color-blue-700:     #1d4ed8;
+    --color-blue-500:     #3b82f6;
+    --color-blue-400:     #60a5fa;
+    --color-blue-300:     #93c5fd;
+    --color-blue-100:     #dbeafe;
+    --color-violet-600:   #7c3aed;
+    --color-violet-400:   #c084fc;
+    --color-slate-600:    #4b5563;
+    --color-slate-400:    #9ca3af;
+    --color-sky-700:      #0369a1;
+    --color-sky-400:      #38bdf8;
+    --color-yellow-400:   #fbbf24;
+    --color-tan-300:      #e2a867;
+    --color-red-700:      #b91c1c;
+    --color-red-600:      #dc2626;
+    --color-red-300:      #fca5a5;
+    --color-red-200:      #fecaca;
+    --color-red-50:       #fef2f2;
+    --color-green-300:    #86efac;
+    --color-green-200:    #bbf7d0;
+    --color-green-50:     #f0fdf4;
+  }
+
+  :root,
+  [data-theme="light"] {
+    --syntax-at:            var(--color-amber-800);
+    --syntax-selector:      var(--color-blue-700);
+    --syntax-property:      var(--color-violet-600);
+    --syntax-value:         var(--color-green-800);
+    --syntax-comment:       var(--color-slate-600);
+    --syntax-string:        var(--color-amber-700);
+    --syntax-number:        var(--color-sky-700);
+
+    --compare-bad-fg:       var(--color-red-700);
+    --compare-bad-bg:       var(--color-red-50);
+    --compare-bad-border:   var(--color-red-200);
+    --compare-good-fg:      var(--color-green-800);
+    --compare-good-bg:      var(--color-green-50);
+    --compare-good-border:  var(--color-green-200);
+
+    --info-fg:              var(--color-blue-700);
+    --info-bg:              var(--color-blue-100);
+    --info-border:          var(--color-blue-500);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --syntax-at:            var(--color-yellow-400);
+      --syntax-selector:      var(--color-blue-400);
+      --syntax-property:      var(--color-violet-400);
+      --syntax-value:         var(--color-green-400);
+      --syntax-comment:       var(--color-slate-400);
+      --syntax-string:        var(--color-tan-300);
+      --syntax-number:        var(--color-sky-400);
+
+      --compare-bad-fg:       var(--color-red-300);
+      --compare-bad-bg:       color-mix(in srgb, var(--color-red-600) 12%, transparent);
+      --compare-bad-border:   color-mix(in srgb, var(--color-red-600) 20%, transparent);
+      --compare-good-fg:      var(--color-green-300);
+      --compare-good-bg:      color-mix(in srgb, var(--color-green-600) 12%, transparent);
+      --compare-good-border:  color-mix(in srgb, var(--color-green-600) 20%, transparent);
+
+      --info-fg:              var(--color-blue-300);
+      --info-bg:              color-mix(in srgb, var(--color-blue-500) 15%, transparent);
+      --info-border:          var(--color-blue-400);
+    }
+  }
+
+  [data-theme="dark"] {
+    --syntax-at:            var(--color-yellow-400);
+    --syntax-selector:      var(--color-blue-400);
+    --syntax-property:      var(--color-violet-400);
+    --syntax-value:         var(--color-green-400);
+    --syntax-comment:       var(--color-slate-400);
+    --syntax-string:        var(--color-tan-300);
+    --syntax-number:        var(--color-sky-400);
+
+    --compare-bad-fg:       var(--color-red-300);
+    --compare-bad-bg:       color-mix(in srgb, var(--color-red-600) 12%, transparent);
+    --compare-bad-border:   color-mix(in srgb, var(--color-red-600) 20%, transparent);
+    --compare-good-fg:      var(--color-green-300);
+    --compare-good-bg:      color-mix(in srgb, var(--color-green-600) 12%, transparent);
+    --compare-good-border:  color-mix(in srgb, var(--color-green-600) 20%, transparent);
+
+    --info-fg:              var(--color-blue-300);
+    --info-bg:              color-mix(in srgb, var(--color-blue-500) 15%, transparent);
+    --info-border:          var(--color-blue-400);
+  }
+
+}
+
+
 /* ── Docs layout ─────────────────────────────────────────────────────────── */
 
 @layer components {
@@ -330,23 +430,14 @@
     color: var(--text-secondary);
   }
 
-  /* Syntax tokens */
-  /* Syntax colours: each meets 4.5:1 on the code block background (WCAG AA) */
-  .t-at      { color: #92400e; }
-  .t-sel     { color: #1d4ed8; }
-  .t-prop    { color: #7c3aed; }
-  .t-val     { color: #166534; }
-  .t-cmt     { color: #4b5563; font-style: italic; }
-  .t-str     { color: #9a3412; }
-  .t-num     { color: #0369a1; }
-
-  [data-theme="dark"] .t-at   { color: #fbbf24; }
-  [data-theme="dark"] .t-sel  { color: #60a5fa; }
-  [data-theme="dark"] .t-prop { color: #c084fc; }
-  [data-theme="dark"] .t-val  { color: #4ade80; }
-  [data-theme="dark"] .t-cmt  { color: #9ca3af; }
-  [data-theme="dark"] .t-str  { color: #e2a867; }
-  [data-theme="dark"] .t-num  { color: #38bdf8; }
+  /* Syntax colours come from --syntax-* tokens (top of this file) */
+  .t-at      { color: var(--syntax-at); }
+  .t-sel     { color: var(--syntax-selector); }
+  .t-prop    { color: var(--syntax-property); }
+  .t-val     { color: var(--syntax-value); }
+  .t-cmt     { color: var(--syntax-comment); font-style: italic; }
+  .t-str     { color: var(--syntax-string); }
+  .t-num     { color: var(--syntax-number); }
 
   /* Callout / note */
   .docs-note {
@@ -365,12 +456,8 @@
   }
 
   .docs-note--warn {
-    border-color: #d97706;
-    background-color: #fffbeb;
-  }
-
-  [data-theme="dark"] .docs-note--warn {
-    background-color: rgb(120 60 0 / 0.15);
+    border-color: var(--accent-default);
+    background-color: var(--accent-subtle);
   }
 
   .docs-note__title {
@@ -410,11 +497,8 @@
     text-transform: uppercase;
   }
 
-  .docs-compare__head--bad  { background: #fef2f2; color: #b91c1c; border-bottom: 1px solid #fecaca; }
-  .docs-compare__head--good { background: #f0fdf4; color: #166534; border-bottom: 1px solid #bbf7d0; }
-
-  [data-theme="dark"] .docs-compare__head--bad  { background: rgb(220 38 38 / 0.12); color: #fca5a5; border-bottom-color: rgb(220 38 38 / 0.2); }
-  [data-theme="dark"] .docs-compare__head--good { background: rgb(22 163 74 / 0.12); color: #86efac; border-bottom-color: rgb(22 163 74 / 0.2); }
+  .docs-compare__head--bad  { background-color: var(--compare-bad-bg);  color: var(--compare-bad-fg);  border-bottom: 1px solid var(--compare-bad-border); }
+  .docs-compare__head--good { background-color: var(--compare-good-bg); color: var(--compare-good-fg); border-bottom: 1px solid var(--compare-good-border); }
 
   .docs-compare__body {
     padding: var(--space-4) var(--space-5);
@@ -685,7 +769,7 @@
     width: 0.5rem;
     height: 0.5rem;
     border-radius: var(--radius-full);
-    background-color: #16a34a;
+    background-color: var(--status-success-fg);
     flex-shrink: 0;
   }
 
