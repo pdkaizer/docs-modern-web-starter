@@ -478,12 +478,16 @@
   /* Compare panels */
   .docs-compare {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    /* minmax(0, …) so a long code line can't widen the grid */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-4);
     margin-top: var(--space-5);
   }
 
   .docs-compare__panel {
+    /* Column so the code area fills the panel when its neighbour is taller */
+    display: flex;
+    flex-direction: column;
     border-radius: var(--radius-lg);
     overflow: hidden;
     border: 1px solid var(--border-subtle);
@@ -507,6 +511,11 @@
     font-size: var(--size-xs);
     line-height: 1.8;
     color: var(--text-secondary);
+    /* Keep the code's line breaks and indentation. The panels are narrow,
+       so long lines wrap instead of hiding behind a scrollbar */
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    flex: 1;
     transition: background-color var(--duration-slow) var(--ease-out);
   }
 
@@ -848,7 +857,7 @@
 
     .docs-article { padding: var(--space-8) var(--space-5); }
 
-    .docs-compare { grid-template-columns: 1fr; }
+    .docs-compare { grid-template-columns: minmax(0, 1fr); }
   }
 
   /* Container query demo (reused from demo.html) */
