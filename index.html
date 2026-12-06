@@ -43,6 +43,9 @@
     <a href="index.html#file-structure" class="docs-sidebar__link">
       <span class="docs-sidebar__link-icon">◻</span> File structure
     </a>
+    <a href="https://mcp.modern-web-starter.com" class="docs-sidebar__link">
+      <span class="docs-sidebar__link-icon">↗</span> Use with AI
+    </a>
 
     <span class="docs-sidebar__section">Core concepts</span>
     <a href="layers.html" class="docs-sidebar__link">
@@ -148,8 +151,8 @@
         <div class="docs-code">
           <div class="docs-code__label">Terminal</div>
           <pre><span class="t-cmt"># Clone the repo</span>
-git clone https://github.com/your-handle/web-starter.git
-cd web-starter
+git clone https://github.com/pdkaizer/modern-web-starter.git
+cd modern-web-starter
 
 <span class="t-cmt"># Open directly — no install needed</span>
 open index.html
@@ -165,6 +168,16 @@ npx serve .</pre>
           <pre>npm install -D vite postcss postcss-import postcss-nesting
 npx vite build</pre>
         </div>
+
+        <h3>With an AI assistant</h3>
+        <p>The Modern Web Starter MCP lets your assistant set up a new project for you, with your site's name, pages, brand colour and fonts, and teaches it the conventions on this site. In Claude Code:</p>
+
+        <div class="docs-code">
+          <div class="docs-code__label">Terminal</div>
+          <pre>claude mcp add modern-web-starter -- npx -y modern-web-starter-mcp</pre>
+        </div>
+
+        <p>Then ask: “Create a new Modern Web Starter project in ~/Sites/my-site.” For Claude Desktop, Cursor, VS Code and other assistants, see <a href="https://mcp.modern-web-starter.com/pages/setup.html">the MCP setup guide</a>.</p>
       </div>
 
       <!-- File structure -->
