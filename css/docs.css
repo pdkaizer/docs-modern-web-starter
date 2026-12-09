@@ -1150,6 +1150,11 @@
     font-size: var(--size-sm);
   }
 
+  /* For lists with no order */
+  .docs-list--bullets {
+    list-style: disc;
+  }
+
   .docs-mt-5 { margin-top: var(--space-5); }
 
   .docs-demo-eyebrow {

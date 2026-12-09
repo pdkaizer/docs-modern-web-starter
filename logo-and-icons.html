@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo and Icons — Modern Web Starter Docs</title>
+  <meta name="description" content="Put a logo mark beside or in place of the site name, make it work in dark mode, and replace the favicon set.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Modern Web Starter Docs">
+  <meta property="og:title" content="Logo and Icons — Modern Web Starter Docs">
+  <meta property="og:description" content="Put a logo mark beside or in place of the site name, make it work in dark mode, and replace the favicon set.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Logo and Icons — Modern Web Starter Docs">
+  <meta name="twitter:description" content="Put a logo mark beside or in place of the site name, make it work in dark mode, and replace the favicon set.">
+  <meta property="og:image" content="https://docs.modern-web-starter.com/images/docs-modern-starter-OG-image.png">
+
+  <script>(function(){var s=null;try{s=localStorage.getItem('theme-preference');}catch(e){}document.documentElement.setAttribute('data-theme',s||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="docs-shell">
+
+  <aside class="docs-sidebar" aria-label="Documentation navigation">
+    <a href="index.html" class="docs-sidebar__logo">
+      <span class="docs-sidebar__logo-name">Modern Web Starter</span>
+      <span class="docs-sidebar__logo-tag">Docs</span>
+    </a>
+    <span class="docs-sidebar__section">Getting started</span>
+    <a href="index.html" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">◈</span> Overview</a>
+    <a href="index.html#quick-start" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">→</span> Quick start</a>
+    <a href="index.html#file-structure" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">◻</span> File structure</a>
+    <a href="https://mcp.modern-web-starter.com" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">↗</span> Use with AI</a>
+    <span class="docs-sidebar__section">Core concepts</span>
+    <a href="layers.html" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">⊞</span> Cascade Layers</a>
+    <a href="tokens.html" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">◎</span> Design Tokens</a>
+    <a href="dark-mode.html" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">◑</span> Dark Mode</a>
+    <a href="container-queries.html" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">⊡</span> Container Queries</a>
+    <span class="docs-sidebar__section">Guides</span>
+    <a href="logo-and-icons.html" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">◇</span> Logo and Icons</a>
+    <span class="docs-sidebar__section">Reference</span>
+    <a href="tokens.html#token-reference" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">≡</span> Token reference</a>
+    <a href="layers.html#layer-reference" class="docs-sidebar__link"><span class="docs-sidebar__link-icon">≡</span> Layer reference</a>
+    <div class="docs-sidebar__spacer"></div>
+    <div class="docs-sidebar__footer">Built with the architecture it documents.</div>
+  </aside>
+
+  <header class="docs-topbar">
+    <div class="docs-topbar__breadcrumb">
+      <span>Starter</span>
+      <span class="docs-topbar__breadcrumb-sep">›</span>
+      <span>Guides</span>
+      <span class="docs-topbar__breadcrumb-sep">›</span>
+      <span class="docs-topbar__breadcrumb-current">Logo and Icons</span>
+    </div>
+    <div class="docs-topbar__actions">
+      <a href="https://github.com/pdkaizer/modern-web-starter" class="btn btn--ghost btn--sm" rel="noopener">GitHub ↗</a>
+      <button class="theme-toggle" aria-label="Switch theme">
+        <svg class="theme-toggle__sun" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.22 4.22l1.42 1.42M14.36 14.36l1.42 1.42M4.22 15.78l1.42-1.42M14.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M17.5 11.5A7.5 7.5 0 0 1 8.5 2.5a7.5 7.5 0 1 0 9 9z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="docs-content" id="main">
+    <div class="docs-two-col">
+
+      <article class="docs-article">
+
+        <div class="docs-page-header">
+          <p class="docs-page-label">Guide</p>
+          <h1>Logo and Icons</h1>
+          <p class="lead">The nav shows the site name as text. Add a logo mark beside it or in its place, make sure it still works in dark mode and for screen readers, and replace the starter's placeholder favicon with your own.</p>
+        </div>
+
+        <div class="docs-section" id="the-site-name">
+          <h2>The site name</h2>
+          <p>Every page starts with the name as text, in the serif font. It's a link to the home page, so it needs nothing else to be accessible.</p>
+
+          <div class="docs-code">
+            <div class="docs-code__label">The nav, as the starter ships it</div>
+            <pre>&lt;<span class="t-at">a</span> <span class="t-prop">href</span>=<span class="t-str">"index.html"</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__logo"</span>&gt;Northlight Studio&lt;/<span class="t-at">a</span>&gt;</pre>
+          </div>
+
+          <p>A logo comes in one of two shapes, and each has its own modifier:</p>
+          <ul class="docs-list docs-list--bullets">
+            <li><strong>A mark</strong>, such as a symbol or monogram, shown beside the name: <code>.site-nav__logo--with-mark</code></li>
+            <li><strong>A wordmark</strong> that already spells out the name, shown on its own: <code>.site-nav__logo--mark-only</code></li>
+          </ul>
+        </div>
+
+        <div class="docs-section" id="mark-beside-the-name">
+          <h2>A mark beside the name</h2>
+          <p>The name stays visible, so the mark adds nothing for a screen reader. Hide it, or the link is read as the name twice, or as a file name: <code>aria-hidden="true"</code> on an inline SVG, <code>alt=""</code> on an image.</p>
+
+          <div class="docs-code">
+            <div class="docs-code__label">Inline SVG (recommended for a one-colour mark)</div>
+            <pre>&lt;<span class="t-at">a</span> <span class="t-prop">href</span>=<span class="t-str">"index.html"</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__logo site-nav__logo--with-mark"</span>&gt;
+  &lt;<span class="t-at">svg</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__mark"</span> <span class="t-prop">viewBox</span>=<span class="t-str">"0 0 24 24"</span> <span class="t-prop">fill</span>=<span class="t-str">"currentColor"</span> <span class="t-prop">aria-hidden</span>=<span class="t-str">"true"</span>&gt;
+    <span class="t-cmt">&lt;!-- your mark's paths --&gt;</span>
+  &lt;/<span class="t-at">svg</span>&gt;
+  Northlight Studio
+&lt;/<span class="t-at">a</span>&gt;</pre>
+          </div>
+
+          <div class="docs-code">
+            <div class="docs-code__label">An image file</div>
+            <pre>&lt;<span class="t-at">a</span> <span class="t-prop">href</span>=<span class="t-str">"index.html"</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__logo site-nav__logo--with-mark"</span>&gt;
+  &lt;<span class="t-at">img</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__mark"</span> <span class="t-prop">src</span>=<span class="t-str">"images/logo.svg"</span> <span class="t-prop">alt</span>=<span class="t-str">""</span> <span class="t-prop">width</span>=<span class="t-str">"24"</span> <span class="t-prop">height</span>=<span class="t-str">"24"</span>&gt;
+  Northlight Studio
+&lt;/<span class="t-at">a</span>&gt;</pre>
+          </div>
+
+          <p>Give an image its <code>width</code> and <code>height</code>. The CSS sets the displayed size, but the attributes tell the browser the shape before the file arrives, so the nav doesn't shift as it loads.</p>
+        </div>
+
+        <div class="docs-section" id="wordmark">
+          <h2>A wordmark on its own</h2>
+          <p>With no visible name, the link needs one from somewhere. Keep the name in the link as screen-reader text and leave the image decorative. The link keeps its name even if the image fails to load.</p>
+
+          <div class="docs-code">
+            <div class="docs-code__label">Mark only</div>
+            <pre>&lt;<span class="t-at">a</span> <span class="t-prop">href</span>=<span class="t-str">"index.html"</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__logo site-nav__logo--mark-only"</span>&gt;
+  &lt;<span class="t-at">img</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__mark"</span> <span class="t-prop">src</span>=<span class="t-str">"images/logo.svg"</span> <span class="t-prop">alt</span>=<span class="t-str">""</span> <span class="t-prop">width</span>=<span class="t-str">"160"</span> <span class="t-prop">height</span>=<span class="t-str">"40"</span>&gt;
+  &lt;<span class="t-at">span</span> <span class="t-prop">class</span>=<span class="t-str">"sr-only"</span>&gt;Northlight Studio&lt;/<span class="t-at">span</span>&gt;
+&lt;/<span class="t-at">a</span>&gt;</pre>
+          </div>
+        </div>
+
+        <div class="docs-section" id="dark-mode">
+          <h2>Dark mode</h2>
+          <p>A dark logo disappears on the dark nav. There are two ways to handle it.</p>
+
+          <h3>Inline SVG with <code>currentColor</code></h3>
+          <p>An inline SVG whose fill or stroke is <code>currentColor</code> takes the link's text colour, which comes from <code>--text-primary</code>. It changes with the theme like the rest of the page, with no extra CSS. This works for a mark in one colour.</p>
+
+          <h3>A light and a dark image</h3>
+          <p>A logo with several colours, or one you only have as a file, needs a version for each theme. Put both in the link: the CSS shows the one that matches.</p>
+
+          <div class="docs-code">
+            <div class="docs-code__label">Two images, one shown at a time</div>
+            <pre>&lt;<span class="t-at">img</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__mark site-nav__mark--light"</span> <span class="t-prop">src</span>=<span class="t-str">"images/logo.svg"</span> <span class="t-prop">alt</span>=<span class="t-str">""</span> <span class="t-prop">width</span>=<span class="t-str">"24"</span> <span class="t-prop">height</span>=<span class="t-str">"24"</span>&gt;
+&lt;<span class="t-at">img</span> <span class="t-prop">class</span>=<span class="t-str">"site-nav__mark site-nav__mark--dark"</span> <span class="t-prop">src</span>=<span class="t-str">"images/logo-dark.svg"</span> <span class="t-prop">alt</span>=<span class="t-str">""</span> <span class="t-prop">width</span>=<span class="t-str">"24"</span> <span class="t-prop">height</span>=<span class="t-str">"24"</span>&gt;</pre>
+          </div>
+
+          <div class="docs-code">
+            <div class="docs-code__label">css/components.css — the swap</div>
+            <pre><span class="t-sel">.site-nav__mark--dark</span> { <span class="t-prop">display</span>: <span class="t-val">none</span>; }
+
+<span class="t-sel">[data-theme="dark"] .site-nav__mark--light</span>,
+<span class="t-sel">.os-dark:not([data-theme="light"]) .site-nav__mark--light</span> { <span class="t-prop">display</span>: <span class="t-val">none</span>; }
+
+<span class="t-sel">[data-theme="dark"] .site-nav__mark--dark</span>,
+<span class="t-sel">.os-dark:not([data-theme="light"]) .site-nav__mark--dark</span> { <span class="t-prop">display</span>: <span class="t-val">block</span>; }</pre>
+          </div>
+
+          <div class="docs-note docs-note--warn">
+            <p class="docs-note__title">Why not &lt;picture&gt;?</p>
+            <p>A <code>&lt;picture&gt;</code> with <code>media="(prefers-color-scheme: dark)"</code> follows the operating system only. It ignores the theme toggle, so someone who picks light mode on a dark OS would get the dark logo on a light nav. The classes follow <code>data-theme</code>, like every other dark-mode rule in the starter.</p>
+          </div>
+
+          <div class="docs-demo">
+            <p class="docs-demo__label">Live — toggle the theme in the top-right corner</p>
+            <div class="flex flex-col gap-6">
+              <a href="#dark-mode" class="site-nav__logo site-nav__logo--with-mark">
+                <svg class="site-nav__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3 21 7.5 12 12 3 7.5Z" fill="currentColor"/>
+                  <path d="M3 12 12 16.5 21 12"/>
+                  <path d="M3 16.5 12 21 21 16.5"/>
+                </svg>
+                Inline SVG with currentColor
+              </a>
+              <a href="#dark-mode" class="site-nav__logo site-nav__logo--with-mark">
+                <img class="site-nav__mark site-nav__mark--light" src="images/logo-example-light.svg" alt="" width="24" height="24">
+                <img class="site-nav__mark site-nav__mark--dark" src="images/logo-example-dark.svg" alt="" width="24" height="24">
+                A light and a dark image
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="docs-section" id="sizing">
+          <h2>Sizing</h2>
+          <p><code>.site-nav__mark</code> is sized in <code>em</code>, so it scales with the name: 1.5em beside the name, 2em on its own, since a wordmark has to carry the name's size by itself. Either way it's capped at the nav's height less a little space, so it never touches the nav's edges.</p>
+          <p>A wide logo takes room from the links. When the logo and links no longer fit on one row, the nav switches to the menu button at any width, not only on small screens.</p>
+        </div>
+
+        <div class="docs-section" id="icons">
+          <h2>Favicon and home-screen icon</h2>
+          <p>The starter ships a placeholder icon set at the root, and every page links to it. Replace the three files with your own, keeping their names, and every page picks them up.</p>
+
+          <div class="docs-code">
+            <div class="docs-code__label">Every page — in &lt;head&gt; (pages in pages/ use ../)</div>
+            <pre>&lt;<span class="t-at">link</span> <span class="t-prop">rel</span>=<span class="t-str">"icon"</span> <span class="t-prop">href</span>=<span class="t-str">"favicon.ico"</span> <span class="t-prop">sizes</span>=<span class="t-str">"32x32"</span>&gt;
+&lt;<span class="t-at">link</span> <span class="t-prop">rel</span>=<span class="t-str">"icon"</span> <span class="t-prop">href</span>=<span class="t-str">"favicon.svg"</span> <span class="t-prop">type</span>=<span class="t-str">"image/svg+xml"</span>&gt;
+&lt;<span class="t-at">link</span> <span class="t-prop">rel</span>=<span class="t-str">"apple-touch-icon"</span> <span class="t-prop">href</span>=<span class="t-str">"apple-touch-icon.png"</span>&gt;</pre>
+          </div>
+
+          <div class="docs-token-table">
+            <table>
+              <thead><tr><th>File</th><th>What it is</th><th>Used for</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><code>favicon.svg</code></td>
+                  <td>The icon as a vector, sharp at any size</td>
+                  <td>Browser tabs and bookmarks in browsers that support SVG icons</td>
+                </tr>
+                <tr>
+                  <td><code>favicon.ico</code></td>
+                  <td>16, 32 and 48px PNGs in one file</td>
+                  <td>Browsers that don't use the SVG, and anything that asks for <code>/favicon.ico</code> directly</td>
+                </tr>
+                <tr>
+                  <td><code>apple-touch-icon.png</code></td>
+                  <td>180×180, square corners, no transparency</td>
+                  <td>The icon when someone adds the site to an iPhone or iPad home screen</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <ul class="docs-list docs-list--bullets">
+            <li><strong>Keep them at the root.</strong> Browsers ask for <code>/favicon.ico</code> even on pages without the link tags, and a missing file logs a 404 on every page load.</li>
+            <li><strong><code>sizes="32x32"</code> on the .ico</strong> stops browsers that support SVG from choosing the .ico instead.</li>
+            <li><strong>The touch icon has square corners.</strong> iOS rounds them itself, and shows transparent areas as black, so give it a solid background.</li>
+            <li><strong>Text in an SVG favicon can't load web fonts.</strong> Use a system font stack, or convert the letters to paths.</li>
+          </ul>
+
+          <p>If you only have a PNG, make <code>favicon.ico</code> and <code>apple-touch-icon.png</code> from it, delete <code>favicon.svg</code> and remove its link tag from every page.</p>
+        </div>
+
+        <div class="docs-section" id="with-the-mcp">
+          <h2>With the MCP</h2>
+          <p>When <a href="https://mcp.modern-web-starter.com">the Modern Web Starter MCP</a> creates a project, it asks whether you have a logo and an icon:</p>
+          <ul class="docs-list docs-list--bullets">
+            <li><strong>Logo:</strong> it goes in the nav on every page, beside the name or, if it already shows the name, on its own. Give a second version for dark mode if it's dark.</li>
+            <li><strong>Icon:</strong> it becomes the three icon files. Without one, a square logo is used, or else a placeholder of your initials in your brand colour, for you to replace later.</li>
+          </ul>
+        </div>
+
+        <div class="docs-section" id="rules">
+          <h2>Rules to follow</h2>
+
+          <div class="docs-token-table">
+            <table>
+              <thead><tr><th>Rule</th><th>Why</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td>A mark beside the name gets <code>alt=""</code> or <code>aria-hidden="true"</code></td>
+                  <td>The name is already in the link; otherwise it's read twice</td>
+                </tr>
+                <tr>
+                  <td>A mark on its own keeps the name in a <code>.sr-only</code> span</td>
+                  <td>The link needs an accessible name, even if the image doesn't load</td>
+                </tr>
+                <tr>
+                  <td>Give logo images <code>width</code> and <code>height</code></td>
+                  <td>The browser reserves the space, so the nav doesn't shift</td>
+                </tr>
+                <tr>
+                  <td>A dark logo needs <code>currentColor</code> or a dark version</td>
+                  <td>Otherwise it disappears on the dark nav</td>
+                </tr>
+                <tr>
+                  <td>Swap logo images with the theme classes, not <code>&lt;picture&gt;</code></td>
+                  <td><code>&lt;picture&gt;</code> ignores the theme toggle</td>
+                </tr>
+                <tr>
+                  <td>Keep the icon files' names and their place at the root</td>
+                  <td>Every page links to them, and browsers ask for <code>/favicon.ico</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="docs-pagination">
+          <a href="container-queries.html" class="docs-pagination__link">
+            <span class="docs-pagination__dir">← Previous</span>
+            <span class="docs-pagination__title">Container Queries</span>
+          </a>
+          <a href="tokens.html#token-reference" class="docs-pagination__link docs-pagination__link--next">
+            <span class="docs-pagination__dir">Reference →</span>
+            <span class="docs-pagination__title">Token Reference</span>
+          </a>
+        </div>
+
+      </article>
+
+      <nav class="docs-on-this-page" aria-label="On this page">
+        <p class="docs-on-this-page__title">On this page</p>
+        <a href="#the-site-name"        class="docs-on-this-page__link">The site name</a>
+        <a href="#mark-beside-the-name" class="docs-on-this-page__link">A mark beside the name</a>
+        <a href="#wordmark"             class="docs-on-this-page__link">A wordmark on its own</a>
+        <a href="#dark-mode"            class="docs-on-this-page__link">Dark mode</a>
+        <a href="#sizing"               class="docs-on-this-page__link">Sizing</a>
+        <a href="#icons"                class="docs-on-this-page__link">Favicon and icons</a>
+        <a href="#with-the-mcp"         class="docs-on-this-page__link">With the MCP</a>
+        <a href="#rules"                class="docs-on-this-page__link">Rules to follow</a>
+      </nav>
+
+    </div>
+  </main>
+
+</div>
+
+<script type="module" src="js/docs.js"></script>
+</body>
+</html>

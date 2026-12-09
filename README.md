@@ -10,6 +10,7 @@ Documentation site for [Modern Web Starter](https://github.com/pdkaizer/modern-w
 | [Design Tokens](tokens.html) | Three-tier token hierarchy: primitives → semantic → component |
 | [Dark Mode](dark-mode.html) | Theme switching as a token concern, not a component concern |
 | [Container Queries](container-queries.html) | Components that respond to their container, not the viewport |
+| [Logo and Icons](logo-and-icons.html) | A logo mark beside or in place of the site name, in light and dark mode, and the favicon set |
 
 ## Getting started
 
@@ -43,6 +44,7 @@ npx vite build
 ├── tokens.html             # Design Tokens guide
 ├── dark-mode.html          # Dark Mode guide
 ├── container-queries.html  # Container Queries guide
+├── logo-and-icons.html     # Logo and Icons guide
 ├── css/
 │   ├── main.css            # Entry point — @layer order + @imports
 │   ├── tokens.css          # All design tokens (T1 → T2 → T3)
